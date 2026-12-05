@@ -1,0 +1,270 @@
+{
+  "id": "eren",
+  "name": "Eren",
+  "species": "cat",
+  "source": "builtin",
+  "atlas": "atlas.png",
+  "baseHeight": 156,
+  "frames": {
+    "walk": {
+      "x": 0,
+      "y": 0,
+      "w": 233,
+      "h": 158,
+      "facing": "right"
+    },
+    "jump": {
+      "x": 235,
+      "y": 0,
+      "w": 196,
+      "h": 157,
+      "facing": "right"
+    },
+    "sitFront": {
+      "x": 433,
+      "y": 0,
+      "w": 152,
+      "h": 156,
+      "facing": "front"
+    },
+    "idle": {
+      "x": 587,
+      "y": 0,
+      "w": 144,
+      "h": 156,
+      "facing": "front"
+    },
+    "lookUp": {
+      "x": 733,
+      "y": 0,
+      "w": 151,
+      "h": 153,
+      "facing": "front"
+    },
+    "sitHappy": {
+      "x": 0,
+      "y": 160,
+      "w": 165,
+      "h": 151,
+      "facing": "front"
+    },
+    "groom": {
+      "x": 167,
+      "y": 160,
+      "w": 173,
+      "h": 151,
+      "facing": "right"
+    },
+    "run": {
+      "x": 342,
+      "y": 160,
+      "w": 239,
+      "h": 149,
+      "facing": "right"
+    },
+    "blink": {
+      "x": 583,
+      "y": 160,
+      "w": 130,
+      "h": 148,
+      "facing": "front"
+    },
+    "stretch": {
+      "x": 715,
+      "y": 160,
+      "w": 270,
+      "h": 146,
+      "facing": "right"
+    },
+    "play": {
+      "x": 0,
+      "y": 313,
+      "w": 203,
+      "h": 138,
+      "facing": "right"
+    },
+    "sleep": {
+      "x": 205,
+      "y": 313,
+      "w": 201,
+      "h": 114,
+      "facing": "right"
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "blink"
+      ],
+      "fps": 3,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "blink": {
+      "frames": [
+        "blink"
+      ],
+      "fps": 3,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "sit": {
+      "frames": [
+        "sitFront"
+      ],
+      "fps": 2,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "happy": {
+      "frames": [
+        "sitHappy"
+      ],
+      "fps": 2,
+      "loop": true,
+      "motion": "purr"
+    },
+    "walk": {
+      "frames": [
+        "walk"
+      ],
+      "fps": 8,
+      "loop": true,
+      "motion": "gait"
+    },
+    "run": {
+      "frames": [
+        "run"
+      ],
+      "fps": 12,
+      "loop": true,
+      "motion": "gallop"
+    },
+    "sleep": {
+      "frames": [
+        "sleep"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "sleep"
+    },
+    "fallAsleep": {
+      "frames": [
+        "sitHappy",
+        "sleep"
+      ],
+      "fps": 0.8,
+      "loop": false,
+      "motion": "settle",
+      "next": "sleep"
+    },
+    "wake": {
+      "frames": [
+        "sleep",
+        "blink"
+      ],
+      "fps": 1.4,
+      "loop": false,
+      "motion": "settle",
+      "next": "stretch"
+    },
+    "jump": {
+      "frames": [
+        "jump"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "none"
+    },
+    "stretch": {
+      "frames": [
+        "stretch"
+      ],
+      "fps": 1,
+      "loop": false,
+      "motion": "stretch",
+      "duration": 1800,
+      "next": "idle"
+    },
+    "play": {
+      "frames": [
+        "play"
+      ],
+      "fps": 6,
+      "loop": true,
+      "motion": "swat"
+    },
+    "lookAround": {
+      "frames": [
+        "sitFront",
+        "lookUp",
+        "sitFront",
+        "idle"
+      ],
+      "fps": 0.9,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "lookUp": {
+      "frames": [
+        "lookUp"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "groom": {
+      "frames": [
+        "groom"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "groom"
+    },
+    "roll": {
+      "frames": [
+        "play"
+      ],
+      "fps": 2,
+      "loop": true,
+      "motion": "roll"
+    },
+    "drag": {
+      "frames": [
+        "jump"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "dangle"
+    },
+    "fall": {
+      "frames": [
+        "jump"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "none"
+    }
+  },
+  "traits": [
+    "Black tabby",
+    "Calm & cool, a little grumpy"
+  ],
+  "defaultPersonality": "lazy",
+  "palette": [
+    "#6f5b4c",
+    "#4b3c33",
+    "#2c221e",
+    "#d9b48a",
+    "#d98a2b"
+  ]
+}

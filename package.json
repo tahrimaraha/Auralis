@@ -1,0 +1,38 @@
+{
+  "name": "petverse",
+  "productName": "Auralis",
+  "version": "0.1.0",
+  "description": "Auralis — A little world that lives on your screen.",
+  "private": true,
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "sprites": "node scripts/build-sprites.mjs && node scripts/sync-extension-assets.mjs",
+    "helper": "bash scripts/build-helper.sh",
+    "native-host:install": "node scripts/install-native-host.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.6.1",
+    "electron-vite": "^6.0.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/nunito": "^5.3.0",
+    "@fontsource/pixelify-sans": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,270 @@
+{
+  "id": "kiara",
+  "name": "Kiara",
+  "species": "cat",
+  "source": "builtin",
+  "atlas": "atlas.png",
+  "baseHeight": 160,
+  "frames": {
+    "walk": {
+      "x": 0,
+      "y": 0,
+      "w": 231,
+      "h": 169,
+      "facing": "right"
+    },
+    "lookUp": {
+      "x": 233,
+      "y": 0,
+      "w": 130,
+      "h": 163,
+      "facing": "front"
+    },
+    "sitFront": {
+      "x": 365,
+      "y": 0,
+      "w": 135,
+      "h": 160,
+      "facing": "front"
+    },
+    "jump": {
+      "x": 502,
+      "y": 0,
+      "w": 192,
+      "h": 160,
+      "facing": "right"
+    },
+    "idle": {
+      "x": 696,
+      "y": 0,
+      "w": 124,
+      "h": 160,
+      "facing": "front"
+    },
+    "sitHappy": {
+      "x": 822,
+      "y": 0,
+      "w": 132,
+      "h": 155,
+      "facing": "front"
+    },
+    "blink": {
+      "x": 0,
+      "y": 171,
+      "w": 118,
+      "h": 154,
+      "facing": "front"
+    },
+    "play": {
+      "x": 120,
+      "y": 171,
+      "w": 226,
+      "h": 138,
+      "facing": "right"
+    },
+    "run": {
+      "x": 348,
+      "y": 171,
+      "w": 215,
+      "h": 136,
+      "facing": "right"
+    },
+    "stretch": {
+      "x": 565,
+      "y": 171,
+      "w": 262,
+      "h": 136,
+      "facing": "right"
+    },
+    "roll": {
+      "x": 0,
+      "y": 327,
+      "w": 259,
+      "h": 133,
+      "facing": "right"
+    },
+    "sleep": {
+      "x": 261,
+      "y": 327,
+      "w": 192,
+      "h": 109,
+      "facing": "right"
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "blink"
+      ],
+      "fps": 3,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "blink": {
+      "frames": [
+        "blink"
+      ],
+      "fps": 3,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "sit": {
+      "frames": [
+        "sitFront"
+      ],
+      "fps": 2,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "happy": {
+      "frames": [
+        "sitHappy"
+      ],
+      "fps": 2,
+      "loop": true,
+      "motion": "purr"
+    },
+    "walk": {
+      "frames": [
+        "walk"
+      ],
+      "fps": 8,
+      "loop": true,
+      "motion": "gait"
+    },
+    "run": {
+      "frames": [
+        "run"
+      ],
+      "fps": 12,
+      "loop": true,
+      "motion": "gallop"
+    },
+    "sleep": {
+      "frames": [
+        "sleep"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "sleep"
+    },
+    "fallAsleep": {
+      "frames": [
+        "sitHappy",
+        "sleep"
+      ],
+      "fps": 0.8,
+      "loop": false,
+      "motion": "settle",
+      "next": "sleep"
+    },
+    "wake": {
+      "frames": [
+        "sleep",
+        "blink"
+      ],
+      "fps": 1.4,
+      "loop": false,
+      "motion": "settle",
+      "next": "stretch"
+    },
+    "jump": {
+      "frames": [
+        "jump"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "none"
+    },
+    "stretch": {
+      "frames": [
+        "stretch"
+      ],
+      "fps": 1,
+      "loop": false,
+      "motion": "stretch",
+      "duration": 1800,
+      "next": "idle"
+    },
+    "play": {
+      "frames": [
+        "play"
+      ],
+      "fps": 6,
+      "loop": true,
+      "motion": "swat"
+    },
+    "lookAround": {
+      "frames": [
+        "sitFront",
+        "lookUp",
+        "sitFront",
+        "idle"
+      ],
+      "fps": 0.9,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "lookUp": {
+      "frames": [
+        "lookUp"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "groom": {
+      "frames": [
+        "sitHappy"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "groom"
+    },
+    "roll": {
+      "frames": [
+        "roll"
+      ],
+      "fps": 2,
+      "loop": true,
+      "motion": "roll"
+    },
+    "drag": {
+      "frames": [
+        "jump"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "dangle"
+    },
+    "fall": {
+      "frames": [
+        "jump"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "none"
+    }
+  },
+  "traits": [
+    "Ginger cat",
+    "Sweet & curious"
+  ],
+  "defaultPersonality": "curious",
+  "palette": [
+    "#f3a542",
+    "#d9782c",
+    "#7a3d1d",
+    "#f6c6c9",
+    "#8fae4a"
+  ]
+}

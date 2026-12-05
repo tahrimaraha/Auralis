@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' petverse: data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' petverse: data: blob:; connect-src 'self' petverse:" />
+    <title>Auralis overlay</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; user-select: none; }
+      canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; }
+      body.over { cursor: grab; }
+      body.dragging { cursor: grabbing; }
+    </style>
+  </head>
+  <body>
+    <canvas id="stage"></canvas>
+    <script type="module" src="./overlay/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+[
+  {
+    "pets": [
+      "kiara",
+      "eren"
+    ],
+    "awake": "kiara-eren-nuzzle.png",
+    "asleep": "kiara-eren-cuddle.png",
+    "left": "kiara"
+  }
+]

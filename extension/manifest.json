@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Auralis",
+  "version": "0.1.0",
+  "description": "A little world that lives on your screen. Controls your Auralis desktop pets and brings them onto web pages.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1+7uK31HFWM4rYJCZX0FUfQH8Gs1GiDCJ9dxQ8qlzUX8mmtfOJHvtAZODCbdDzvgFWDkz9aopau+wxJGtaRdzKLj0enCShw+9pZ/DX7O9IfR4P79nFAPY2YA2CLKSRCnMXk/I8zSt9EYqTCiKnpF9y+A1whB756JL5T1F13ObWwmWCGRjwCM7TsfegTKGucHdK/1GkUNXu7zQJeauQHUDzBjoUkHpT8iHP2YRcZDbvQqIOIIBqAyaDHlilMYTeytCTqvZ8hlRniC48qL0D7A0Pu2T5GUYXdjcSshqKcvR8kCZGrJ5IMsmpYevE+VLeBTe5rxqVxjiiaW0t461Wi+zwIDAQAB",
+  "permissions": ["nativeMessaging", "storage", "alarms"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Auralis", "default_icon": { "32": "assets/icon-32.png", "128": "assets/icon-128.png" } },
+  "icons": { "32": "assets/icon-32.png", "128": "assets/icon-128.png" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_idle" }],
+  "web_accessible_resources": [{ "resources": ["assets/*"], "matches": ["<all_urls>"] }]
+}

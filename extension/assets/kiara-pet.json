@@ -1,0 +1,602 @@
+{
+  "id": "kiara",
+  "name": "Kiara",
+  "species": "cat",
+  "source": "builtin",
+  "atlas": "atlas.png",
+  "baseHeight": 228,
+  "frames": {
+    "idle_0": {
+      "x": 664,
+      "y": 242,
+      "w": 226,
+      "h": 232,
+      "facing": "front"
+    },
+    "idle_1": {
+      "x": 892,
+      "y": 242,
+      "w": 226,
+      "h": 232,
+      "facing": "front"
+    },
+    "blink_0": {
+      "x": 1120,
+      "y": 242,
+      "w": 226,
+      "h": 232,
+      "facing": "front"
+    },
+    "sit_0": {
+      "x": 1348,
+      "y": 242,
+      "w": 222,
+      "h": 228,
+      "facing": "front"
+    },
+    "happy_0": {
+      "x": 732,
+      "y": 0,
+      "w": 226,
+      "h": 234,
+      "facing": "front"
+    },
+    "happy_1": {
+      "x": 960,
+      "y": 0,
+      "w": 226,
+      "h": 234,
+      "facing": "front"
+    },
+    "walk_0": {
+      "x": 1610,
+      "y": 478,
+      "w": 278,
+      "h": 201,
+      "facing": "left"
+    },
+    "walk_1": {
+      "x": 0,
+      "y": 695,
+      "w": 278,
+      "h": 201,
+      "facing": "left"
+    },
+    "walk_2": {
+      "x": 280,
+      "y": 695,
+      "w": 278,
+      "h": 201,
+      "facing": "left"
+    },
+    "walk_3": {
+      "x": 560,
+      "y": 695,
+      "w": 278,
+      "h": 201,
+      "facing": "left"
+    },
+    "walk_4": {
+      "x": 840,
+      "y": 695,
+      "w": 278,
+      "h": 201,
+      "facing": "left"
+    },
+    "run_0": {
+      "x": 1328,
+      "y": 898,
+      "w": 312,
+      "h": 167,
+      "facing": "left"
+    },
+    "run_1": {
+      "x": 1642,
+      "y": 898,
+      "w": 312,
+      "h": 167,
+      "facing": "left"
+    },
+    "run_2": {
+      "x": 0,
+      "y": 1088,
+      "w": 312,
+      "h": 167,
+      "facing": "left"
+    },
+    "run_3": {
+      "x": 314,
+      "y": 1088,
+      "w": 312,
+      "h": 167,
+      "facing": "left"
+    },
+    "run_4": {
+      "x": 628,
+      "y": 1088,
+      "w": 312,
+      "h": 167,
+      "facing": "left"
+    },
+    "sleep_0": {
+      "x": 1466,
+      "y": 1257,
+      "w": 230,
+      "h": 113,
+      "facing": "right"
+    },
+    "sleep_1": {
+      "x": 1698,
+      "y": 1257,
+      "w": 230,
+      "h": 113,
+      "facing": "right"
+    },
+    "sleep_2": {
+      "x": 0,
+      "y": 1411,
+      "w": 230,
+      "h": 113,
+      "facing": "right"
+    },
+    "sleep_3": {
+      "x": 232,
+      "y": 1411,
+      "w": 230,
+      "h": 113,
+      "facing": "right"
+    },
+    "fallAsleep_0": {
+      "x": 1188,
+      "y": 0,
+      "w": 330,
+      "h": 234,
+      "facing": "front"
+    },
+    "fallAsleep_1": {
+      "x": 1520,
+      "y": 0,
+      "w": 330,
+      "h": 234,
+      "facing": "left"
+    },
+    "fallAsleep_2": {
+      "x": 0,
+      "y": 242,
+      "w": 330,
+      "h": 234,
+      "facing": "left"
+    },
+    "fallAsleep_3": {
+      "x": 332,
+      "y": 242,
+      "w": 330,
+      "h": 234,
+      "facing": "right"
+    },
+    "wake_0": {
+      "x": 1226,
+      "y": 1088,
+      "w": 304,
+      "h": 152,
+      "facing": "right"
+    },
+    "wake_1": {
+      "x": 1532,
+      "y": 1088,
+      "w": 304,
+      "h": 152,
+      "facing": "right"
+    },
+    "wake_2": {
+      "x": 0,
+      "y": 1257,
+      "w": 304,
+      "h": 152,
+      "facing": "left"
+    },
+    "jump_0": {
+      "x": 1648,
+      "y": 695,
+      "w": 296,
+      "h": 188,
+      "facing": "right"
+    },
+    "jump_1": {
+      "x": 0,
+      "y": 898,
+      "w": 296,
+      "h": 188,
+      "facing": "right"
+    },
+    "jump_2": {
+      "x": 298,
+      "y": 898,
+      "w": 296,
+      "h": 188,
+      "facing": "right"
+    },
+    "fall_0": {
+      "x": 942,
+      "y": 1088,
+      "w": 282,
+      "h": 161,
+      "facing": "right"
+    },
+    "drag_0": {
+      "x": 1120,
+      "y": 695,
+      "w": 310,
+      "h": 199,
+      "facing": "right"
+    },
+    "stretch_0": {
+      "x": 418,
+      "y": 478,
+      "w": 296,
+      "h": 206,
+      "facing": "left"
+    },
+    "stretch_1": {
+      "x": 716,
+      "y": 478,
+      "w": 296,
+      "h": 206,
+      "facing": "left"
+    },
+    "stretch_2": {
+      "x": 1014,
+      "y": 478,
+      "w": 296,
+      "h": 206,
+      "facing": "left"
+    },
+    "stretch_3": {
+      "x": 1312,
+      "y": 478,
+      "w": 296,
+      "h": 206,
+      "facing": "left"
+    },
+    "play_0": {
+      "x": 1572,
+      "y": 242,
+      "w": 416,
+      "h": 215,
+      "facing": "left"
+    },
+    "play_1": {
+      "x": 0,
+      "y": 478,
+      "w": 416,
+      "h": 215,
+      "facing": "left"
+    },
+    "lookAround_0": {
+      "x": 0,
+      "y": 0,
+      "w": 242,
+      "h": 240,
+      "facing": "front"
+    },
+    "lookAround_1": {
+      "x": 244,
+      "y": 0,
+      "w": 242,
+      "h": 240,
+      "facing": "front"
+    },
+    "lookAround_2": {
+      "x": 488,
+      "y": 0,
+      "w": 242,
+      "h": 240,
+      "facing": "left"
+    },
+    "lookUp_0": {
+      "x": 1432,
+      "y": 695,
+      "w": 214,
+      "h": 197,
+      "facing": "right"
+    },
+    "groom_0": {
+      "x": 596,
+      "y": 898,
+      "w": 364,
+      "h": 168,
+      "facing": "left"
+    },
+    "groom_1": {
+      "x": 962,
+      "y": 898,
+      "w": 364,
+      "h": 168,
+      "facing": "left"
+    },
+    "roll_0": {
+      "x": 306,
+      "y": 1257,
+      "w": 288,
+      "h": 146,
+      "facing": "front"
+    },
+    "roll_1": {
+      "x": 596,
+      "y": 1257,
+      "w": 288,
+      "h": 146,
+      "facing": "front"
+    },
+    "roll_2": {
+      "x": 886,
+      "y": 1257,
+      "w": 288,
+      "h": 146,
+      "facing": "front"
+    },
+    "roll_3": {
+      "x": 1176,
+      "y": 1257,
+      "w": 288,
+      "h": 146,
+      "facing": "front"
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_1",
+        "idle_1",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_0",
+        "idle_1",
+        "idle_1"
+      ],
+      "fps": 4,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "blink": {
+      "frames": [
+        "blink_0"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "sit": {
+      "frames": [
+        "sit_0"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "happy": {
+      "frames": [
+        "happy_1",
+        "happy_1",
+        "happy_1",
+        "happy_0",
+        "happy_1",
+        "happy_1",
+        "happy_1",
+        "happy_1"
+      ],
+      "fps": 1.5,
+      "loop": true,
+      "motion": "purr"
+    },
+    "walk": {
+      "frames": [
+        "walk_0",
+        "walk_1",
+        "walk_2",
+        "walk_3",
+        "walk_4"
+      ],
+      "fps": 7,
+      "loop": true,
+      "motion": "none",
+      "stride": 0.62
+    },
+    "run": {
+      "frames": [
+        "run_0",
+        "run_1",
+        "run_2",
+        "run_3",
+        "run_4"
+      ],
+      "fps": 11,
+      "loop": true,
+      "motion": "none",
+      "stride": 1.15
+    },
+    "sleep": {
+      "frames": [
+        "sleep_0",
+        "sleep_0",
+        "sleep_1",
+        "sleep_1",
+        "sleep_2",
+        "sleep_2",
+        "sleep_3",
+        "sleep_3",
+        "sleep_2",
+        "sleep_2",
+        "sleep_1",
+        "sleep_1"
+      ],
+      "fps": 1.2,
+      "loop": true,
+      "motion": "sleep"
+    },
+    "fallAsleep": {
+      "frames": [
+        "fallAsleep_0",
+        "fallAsleep_1",
+        "fallAsleep_2",
+        "fallAsleep_3"
+      ],
+      "fps": 1.6,
+      "loop": false,
+      "motion": "settle",
+      "next": "sleep"
+    },
+    "wake": {
+      "frames": [
+        "wake_0",
+        "wake_1",
+        "wake_2"
+      ],
+      "fps": 2.2,
+      "loop": false,
+      "motion": "settle",
+      "next": "stretch"
+    },
+    "jump": {
+      "frames": [
+        "jump_0",
+        "jump_1",
+        "jump_2"
+      ],
+      "fps": 4.5,
+      "loop": false,
+      "motion": "none"
+    },
+    "fall": {
+      "frames": [
+        "fall_0"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "none"
+    },
+    "drag": {
+      "frames": [
+        "drag_0"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "dangle"
+    },
+    "stretch": {
+      "frames": [
+        "stretch_0",
+        "stretch_1",
+        "stretch_2",
+        "stretch_2",
+        "stretch_3"
+      ],
+      "fps": 2.8,
+      "loop": false,
+      "motion": "none",
+      "next": "idle"
+    },
+    "play": {
+      "frames": [
+        "play_0",
+        "play_0",
+        "play_1",
+        "play_0",
+        "play_1",
+        "play_1"
+      ],
+      "fps": 3,
+      "loop": true,
+      "motion": "none"
+    },
+    "lookAround": {
+      "frames": [
+        "lookAround_0",
+        "lookAround_1",
+        "lookAround_1",
+        "lookAround_0",
+        "lookAround_2",
+        "lookAround_2",
+        "lookAround_0"
+      ],
+      "fps": 0.9,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "lookUp": {
+      "frames": [
+        "lookUp_0"
+      ],
+      "fps": 1,
+      "loop": true,
+      "motion": "breathe"
+    },
+    "groom": {
+      "frames": [
+        "groom_0",
+        "groom_1",
+        "groom_0",
+        "groom_1",
+        "groom_1",
+        "groom_0"
+      ],
+      "fps": 2.5,
+      "loop": true,
+      "motion": "groom"
+    },
+    "roll": {
+      "frames": [
+        "roll_0",
+        "roll_1",
+        "roll_2",
+        "roll_3",
+        "roll_2",
+        "roll_1"
+      ],
+      "fps": 3,
+      "loop": true,
+      "motion": "none"
+    }
+  },
+  "traits": [
+    "Ginger cat",
+    "Sweet & curious"
+  ],
+  "defaultPersonality": "curious",
+  "palette": [
+    "#f3a542",
+    "#d9782c",
+    "#7a3d1d",
+    "#f6c6c9",
+    "#8fae4a"
+  ]
+}

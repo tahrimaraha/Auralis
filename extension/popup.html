@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="assets/kiara-portrait.png" alt="" class="logo" />
+      <div>
+        <h1>Auralis</h1>
+        <div id="conn" class="conn">Checking the desktop app…</div>
+      </div>
+    </header>
+
+    <section id="offline" class="card warn" hidden>
+      <b>Desktop companion isn't running.</b>
+      <p>Open Auralis on your Mac to control your desktop pets. Pets on web pages still work.</p>
+    </section>
+
+    <section class="card">
+      <div class="row between">
+        <h2>Pets</h2>
+        <div class="row">
+          <button data-all="sleep" class="chip">💤 Sleep</button>
+          <button data-all="wake" class="chip">☀️ Wake</button>
+        </div>
+      </div>
+      <ul id="pets"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Activity mode</h2>
+      <div id="modes" class="modes"></div>
+      <div class="next" id="next"></div>
+    </section>
+
+    <section class="card">
+      <h2>Animations</h2>
+      <div class="row wrap" id="anims"></div>
+    </section>
+
+    <section class="card">
+      <label class="toggle-row"><span>Show pets on web pages</span><input type="checkbox" id="webPets" /></label>
+      <div class="row wrap">
+        <button class="chip" id="focus">🎧 Focus 25 min</button>
+        <button class="chip" id="hide">🙈 Hide all</button>
+        <button class="chip" id="customize">✎ Customize</button>
+        <button class="chip" id="schedule">◷ Schedule</button>
+      </div>
+    </section>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
